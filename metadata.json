@@ -1,0 +1,6 @@
+{
+  "name": "Solis Café",
+  "description": "A premium mobile-first coffee shop ordering system with customer and staff portals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
